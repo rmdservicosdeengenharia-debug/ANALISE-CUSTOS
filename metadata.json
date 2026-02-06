@@ -1,0 +1,5 @@
+{
+  "name": "Analista de Custos AI atual 31_01",
+  "description": "Intelligent cost analysis system that compares supplier quotes, extracts data, and provides technical recommendations using Gemini AI.",
+  "requestFramePermissions": []
+}
